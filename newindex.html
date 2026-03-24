@@ -1,0 +1,813 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Ar. Gavin Deral | BIM &amp; Computational Design Specialist</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f48c25",
+                        "background-light": "#f8f7f5",
+                        "background-dark": "#221910",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: #221910;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #f48c25;
+        }
+
+          html {
+  scroll-behavior: smooth;
+}
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 selection:bg-primary selection:text-background-dark">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<!-- Navigation -->
+<header class="fixed top-0 z-50 w-full border-b border-primary/10 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md">
+<div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-4 lg:px-10">
+<div class="flex items-center gap-3">
+<div class="flex h-8 w-8 items-center justify-center rounded bg-primary text-background-dark">
+<span class="material-symbols-outlined text-xl font-bold">architecture</span>
+</div>
+<h2 class="text-xl font-bold tracking-tight text-slate-900 dark:text-slate-100">Ar. Gavin Deral</h2>
+</div>
+<nav class="hidden items-center gap-8 md:flex">
+<a class="text-sm font-medium transition-colors hover:text-primary" href="#home">Home</a>
+<a class="text-sm font-medium transition-colors hover:text-primary" href="#projects">Projects</a>
+<a class="text-sm font-medium transition-colors hover:text-primary" href="#skills">Skills</a>
+<a class="text-sm font-medium transition-colors hover:text-primary" href="#experience">Experience</a>
+<a class="text-sm font-medium transition-colors hover:text-primary" href="#contact">Contact</a>
+
+</nav>
+</nav>
+<button id="menuBtn" class="md:hidden text-slate-900 dark:text-slate-100">
+  <span id="menuIcon" class="material-symbols-outlined">menu</span>
+</button>
+<div id="mobileMenu"
+class="absolute top-full left-0 w-full bg-background-light dark:bg-background-dark 
+border-t border-primary/10 shadow-lg md:hidden 
+max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
+  <div class="flex flex-col items-center text-center py-6 space-y-4">
+    <a class="text-lg font-medium hover:text-primary" href="#home">Home</a>
+    <a class="text-lg font-medium hover:text-primary" href="#projects">Projects</a>
+    <a class="text-lg font-medium hover:text-primary" href="#skills">Skills</a>
+    <a class="text-lg font-medium hover:text-primary" href="#experience">Experience</a>
+    <a class="text-lg font-medium hover:text-primary" href="#contact">Contact</a>
+  </div>
+</div>
+</header>
+<main class="flex-1 pt-16">
+<!-- Hero Section -->
+<section class="relative flex min-h-[85vh] items-center justify-center px-6 lg:px-10" id="home">
+<div class="absolute inset-0 z-0">
+<div class="h-full w-full bg-cover bg-center" style="background-image: linear-gradient(to bottom, rgba(34, 25, 16, 0.7), rgba(34, 25, 16, 0.95)), url('download\ \(5\).jpeg');"></div>
+</div>
+<div class="relative z-10 mx-auto max-w-4xl text-center">
+<div class="mb-6 inline-flex items-center rounded-full bg-primary/20 px-3 py-1 text-xs font-bold uppercase tracking-widest text-primary">
+                    Architect Portfolio
+                </div>
+
+
+                <h1 class="mb-4 text-5xl md:text-7xl lg:text-8xl text-white tracking-tight leading-tight font-[Playfair_Display]">
+  Ar. Gavin Deral
+</h1>
+
+<p class="text-xl md:text-2xl text-primary font-medium">
+  <span id="roles-text"></span>
+  <span class="border-r-2 border-primary ml-1 animate-pulse"></span>
+</p>
+
+
+<p class="mx-auto mb-10 max-w-2xl text-lg text-slate-300 md:text-xl">
+                    M.Arch [Digital Technology in Buildings] <span class="mx-2 text-primary">|</span> BIM &amp; Computational Design Specialist
+                </p>
+<div class="flex flex-col items-center justify-center gap-4 sm:flex-row">
+<a class="flex min-w-[180px] items-center justify-center gap-2 rounded-lg bg-primary px-8 py-4 text-base font-bold text-background-dark transition-all hover:bg-primary/90" href="#projects">
+                        View Portfolio
+                        <span class="material-symbols-outlined">arrow_forward</span>
+</a>
+<a class="flex min-w-[180px] items-center justify-center gap-2 rounded-lg border border-primary/30 bg-white/5 px-8 py-4 text-base font-bold text-white backdrop-blur-sm transition-all hover:bg-white/10" href="#contact">
+                        Get in Touch
+                    </a>
+</div>
+</div>
+</section>
+<!-- Vision & Expert Profile -->
+<section class="bg-background-light py-24 dark:bg-background-dark lg:py-32" id="about">
+<div class="mx-auto max-w-7xl px-6 lg:px-10">
+<div class="grid items-center gap-16 lg:grid-cols-2">
+<div class="relative">
+<div class="aspect-[4/5] overflow-hidden rounded-2xl bg-slate-200 dark:bg-slate-800">
+<img alt="Portrait of Gavin Deral" class="h-full w-full object-cover transition-all duration-500 " src="WhatsApp Image 2026-03-09 at 6.19.21 PM.jpeg"/>
+</div>
+<div class="absolute -bottom-6 -right-6 h-48 w-48 rounded-2xl border-4 border-background-dark bg-primary p-6 shadow-xl hidden md:block">
+<div class="flex h-full flex-col justify-end">
+<span class="text-
+4xl font-black text-background-dark">08+</span>
+<span class="text-xs font-bold uppercase tracking-wider text-background-dark/80">Years of Digital Innovation</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-6">
+<h2 class="text-sm font-bold uppercase tracking-[0.2em] text-primary">The Vision</h2>
+<h3 class="text-4xl font-bold leading-tight text-slate-900 dark:text-white md:text-5xl">Digital Technology in Buildings Specialist</h3>
+<p class="text-lg leading-relaxed text-slate-600 dark:text-slate-400">
+                            Expert in Building Information Modeling (BIM), computational design, and high-end architectural visualization. My work bridges the gap between complex digital simulations and physical construction, focusing on how technology enhances human-centric design.
+                        </p>
+<div class="grid grid-cols-1 gap-6 sm:grid-cols-2">
+<div class="rounded-xl border border-primary/10 bg-primary/5 p-6">
+<span class="material-symbols-outlined mb-3 text-3xl text-primary">developer_board</span>
+<h4 class="mb-2 font-bold dark:text-white">BIM Management</h4>
+<p class="text-sm text-slate-500">End-to-end BIM workflow integration for complex large-scale developments.</p>
+</div>
+<div class="rounded-xl border border-primary/10 bg-primary/5 p-6">
+<span class="material-symbols-outlined mb-3 text-3xl text-primary">data_object</span>
+<h4 class="mb-2 font-bold dark:text-white">Computational Design</h4>
+<p class="text-sm text-slate-500">Algorithmic approach to form-finding and performance-driven geometry.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Featured Works -->
+<section class="bg-slate-50 py-24 dark:bg-black/20 lg:py-32" id="projects">
+<div class="mx-auto max-w-7xl px-6 lg:px-10">
+<div class="mb-16 flex flex-col items-end justify-between gap-4 md:flex-row">
+<div>
+<h2 class="text-sm font-bold uppercase tracking-[0.2em] text-primary">Portfolio</h2>
+<h3 class="mt-2 text-4xl font-bold text-slate-900 dark:text-white md:text-5xl">Featured Works</h3>
+</div>
+<p class="max-w-md text-right text-slate-500">
+                        Selected projects demonstrating technical depth and aesthetic excellence through digital integration.
+                    </p>
+</div>
+<div class="grid gap-12">
+<!-- Expanded Project: Aura Zero -->
+<div class="overflow-hidden rounded-2xl bg-white dark:bg-slate-900 shadow-xl max-w-6xl mx-auto">
+
+  <div class="grid grid-cols-1 lg:grid-cols-2">
+
+    <!-- Image Section (Left) -->
+    <div class="relative h-[300px] lg:h-auto overflow-hidden">
+      <img 
+        src="Gavin_05 portfolio2024 (1)_8.jpg.jpeg"
+        alt="Aura Zero Building"
+        class="w-full h-full object-cover"
+      />
+      <div class="absolute bottom-4 right-4 rounded bg-black/70 px-3 py-1 text-[10px] font-bold text-white uppercase backdrop-blur-sm">
+        Aura Zero Visualization
+      </div>
+    </div>
+
+    <!-- Content Section (Right) -->
+    <div class="p-8 lg:p-12 flex flex-col justify-center">
+
+      <div class="mb-4 text-xs font-bold uppercase tracking-widest text-primary">
+        Residential | Net-Zero Energy
+      </div>
+
+      <h4 class="mb-4 text-3xl font-bold dark:text-white">
+        Aura Zero: Mass Custom Housing
+      </h4>
+
+      <p class="mb-8 text-slate-600 dark:text-slate-400">
+        A pioneering residential development designed for 300 IT staff. Achieves zero energy consumption through innovative design strategies, incorporating energy-efficient materials, solar panels, and passive cooling.
+      </p>
+
+      <div class="grid gap-6 sm:grid-cols-2">
+
+        <div class="rounded-lg bg-background-light dark:bg-background-dark p-4 border border-primary/10">
+          <h5 class="text-xs font-bold uppercase text-primary mb-2">
+            Computational Logic
+          </h5>
+          <p class="text-sm text-slate-500">
+            Shape grammar based on duplication, transformation, and Boolean subtraction for optimized density.
+          </p>
+        </div>
+
+        <div class="rounded-lg bg-background-light dark:bg-background-dark p-4 border border-primary/10">
+          <h5 class="text-xs font-bold uppercase text-primary mb-2">
+            Environmental Strategy
+          </h5>
+          <p class="text-sm text-slate-500">
+            Integrated daylight autonomy (sDA) and wind flow simulations to minimize glare and overheating.
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+<!-- Other Featured Projects Grid -->
+<div class="grid gap-8 md:grid-cols-2">
+<!-- Project: Reverse Zenith -->
+<div class="group relative overflow-hidden rounded-xl bg-background-dark">
+<div class="aspect-video w-full overflow-hidden">
+<img alt="Reverse Zenith" class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110" src="download (4).jpeg"/>
+</div>
+<div class="p-6">
+<div class="mb-2 text-xs font-bold text-primary uppercase">Commercial | Computational</div>
+<h4 class="text-xl font-bold text-white">Reverse Zenith</h4>
+<p class="mt-2 text-sm text-slate-400">Exploration of inverted gravity in structural forms using Rhino Grasshopper for high-rise innovation.</p>
+</div>
+</div>
+<!-- Project: LEE'shell Pavilion -->
+<div class="group relative overflow-hidden rounded-xl bg-background-dark">
+<div class="aspect-video w-full overflow-hidden">
+<img alt="LEE'shell Pavilion" class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110" src="Gavin_05 portfolio2024 (17)_12.jpg.jpeg"/>
+</div>
+<div class="p-6">
+<div class="mb-2 text-xs font-bold text-primary uppercase">Experimental | Pavilion</div>
+<h4 class="text-xl font-bold text-white">LEE'shell Pavilion</h4>
+<p class="mt-2 text-sm text-slate-400">Biomimetic shell structure designed for optimal natural light diffusion using rotational arcs.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Step 1: Computational Logic & Scripting -->
+<section class="bg-background-light py-24 dark:bg-background-dark lg:py-32" id="computational">
+<div class="mx-auto max-w-7xl px-6 lg:px-10">
+<div class="mb-16">
+<h2 class="text-sm font-bold uppercase tracking-[0.2em] text-primary">Phase 01: Generative Logic</h2>
+<h3 class="mt-2 text-4xl font-bold text-slate-900 dark:text-white">Computational Design Engine</h3>
+</div>
+<div class="grid gap-12 lg:grid-cols-2">
+<div class="flex flex-col gap-8">
+<div class="overflow-hidden rounded-2xl border border-primary/10 bg-white dark:bg-slate-900 p-8 shadow-xl">
+<div class="mb-6 flex items-center justify-between">
+<h4 class="text-xl font-bold dark:text-white">LEE'shell: Grasshopper Script</h4>
+<span class="rounded bg-primary/20 px-3 py-1 text-[10px] font-bold text-primary uppercase">Parametric Engine</span>
+</div>
+<div class="aspect-video w-full overflow-hidden rounded-lg bg-slate-100 dark:bg-slate-950">
+<img alt="Grasshopper Script for LEE'shell Pavilion" class="h-full w-full object-contain p-4" src="Gavin_05 portfolio2024 (1)_12.jpg.jpeg"/>
+</div>
+<p class="mt-6 text-sm text-slate-500 leading-relaxed italic">
+                                Scripting complex architectural responses through automated geometric iteration. The "rotated arc shell" uses a series of arcs rotated around a central axis to form a cohesive, sheltering skin.
+                            </p>
+</div>
+</div>
+<div class="flex flex-col justify-center">
+<div class="rounded-2xl border border-primary/20 bg-primary/5 p-8">
+<div class="mb-6 flex h-12 w-12 items-center justify-center rounded-lg bg-primary text-background-dark">
+<span class="material-symbols-outlined text-2xl">architecture</span>
+</div>
+<h4 class="text-2xl font-bold dark:text-white mb-4">The Rotation Arc Concept</h4>
+<p class="text-slate-600 dark:text-slate-400 text-base leading-relaxed mb-6">
+                                The design philosophy utilizes algorithmic form-finding to achieve structural elegance. By defining mathematical parameters for arc rotation, we create a dynamic volume that responds to both aesthetic intent and environmental necessity.
+                            </p>
+<div class="grid grid-cols-2 gap-4">
+<div class="rounded-xl bg-background-light dark:bg-background-dark p-4 border border-primary/10">
+<span class="text-primary font-bold block mb-1">Rotational Arcs</span>
+<p class="text-xs text-slate-500">Central axis arrangement for organic sheltering.</p>
+</div>
+<div class="rounded-xl bg-background-light dark:bg-background-dark p-4 border border-primary/10">
+<span class="text-primary font-bold block mb-1">Parametric Control</span>
+<p class="text-xs text-slate-500">Real-time geometry adjustment via sliders.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Step 2: Environmental Analysis -->
+<section class="bg-slate-50 py-24 dark:bg-black/40 lg:py-32" id="analysis">
+<div class="mx-auto max-w-7xl px-6 lg:px-10">
+<div class="mb-16 text-center">
+<h2 class="text-sm font-bold uppercase tracking-[0.2em] text-primary">Phase 02: Performance Validation</h2>
+<h3 class="mt-2 text-4xl font-bold text-slate-900 dark:text-white">Environmental Data Integration</h3>
+</div>
+<div class="grid gap-8 lg:grid-cols-2">
+<!-- Light Analysis -->
+<div class="rounded-2xl bg-white dark:bg-slate-900 p-8 shadow-lg border border-primary/10">
+<div class="mb-6 flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">wb_sunny</span>
+<h4 class="text-xl font-bold dark:text-white">Light Analysis</h4>
+</div>
+<img alt="Daylight Autonomy Heatmap" class="rounded-lg w-full mb-6 border border-slate-200 dark:border-slate-800" src="Gavin_05 portfolio2024 (1)_11.jpg.jpeg"/>
+<p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                            Spatial Daylight Autonomy (sDA) percentage of area meeting minimum daylight illuminance. Window apertures are strategically optimized for maximum daylight penetration, achieving uniformity across all composite climate conditions.
+                        </p>
+</div>
+<!-- Wind Flow Analysis -->
+<div class="rounded-2xl bg-white dark:bg-slate-900 p-8 shadow-lg border border-primary/10">
+<div class="mb-6 flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">air</span>
+<h4 class="text-xl font-bold dark:text-white">Wind Flow Analysis</h4>
+</div>
+<img alt="CFD Airflow Simulation" class="rounded-lg w-full mb-6 border border-slate-200 dark:border-slate-800" src="Gavin_05 portfolio2024 (1)_9.jpg.jpeg"/>
+<p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                            Optimized design streamlines wind flow across the building. CFD simulations ensure windows are positioned for maximum internal cross-ventilation and efficiency, reducing reliance on mechanical cooling.
+                        </p>
+</div>
+</div>
+<!-- Energy Modeling Summary -->
+<div class="mt-12 rounded-2xl bg-background-dark p-8 border border-primary/20 shadow-2xl overflow-hidden relative">
+<div class="relative z-10 grid md:grid-cols-3 gap-8 items-center">
+<div class="md:col-span-1">
+<h4 class="text-2xl font-bold text-white mb-4">Building Energy Modeling</h4>
+<p class="text-slate-400 text-sm leading-relaxed">
+                                Detailed electric consumption (kWh) tracking and analysis of energy performance across various design choices to optimize project efficiency.
+                            </p>
+<div class="mt-6 flex flex-wrap gap-2">
+<span class="rounded bg-primary/20 px-3 py-1 text-[10px] font-bold text-primary uppercase">EPI: 71.81 kWh/sqm</span>
+<span class="rounded bg-primary/20 px-3 py-1 text-[10px] font-bold text-primary uppercase">LEED Points: 2</span>
+</div>
+</div>
+<div class="md:col-span-2 overflow-hidden rounded-xl bg-slate-100 dark:bg-slate-800/50 p-2">
+<img alt="Energy Consumption Data" class="w-full object-cover" src="Gavin_05 portfolio2024 (1)_6.jpg.jpeg"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Step 3: Technical Blueprints -->
+<section class="py-24 lg:py-32" id="technical">
+<div class="mx-auto max-w-7xl px-6 lg:px-10">
+<div class="mb-16">
+<h2 class="text-sm font-bold uppercase tracking-[0.2em] text-primary">Phase 03: Technical Execution</h2>
+<h3 class="mt-2 text-4xl font-bold text-slate-900 dark:text-white">Documentation &amp; Blueprints</h3>
+<p class="mt-4 max-w-2xl text-slate-600 dark:text-slate-400">
+                        Translating computational complexity into constructible precision through BIM Level 3 standards.
+                    </p>
+</div>
+<div class="grid gap-8 lg:grid-cols-12">
+<div class="lg:col-span-8 space-y-8">
+<!-- Main Site Plan -->
+<div class="rounded-2xl border border-primary/10 bg-slate-50 dark:bg-slate-900/50 p-6 shadow-sm overflow-hidden">
+<div class="mb-4 flex items-center justify-between">
+<h5 class="text-xs font-bold uppercase tracking-widest text-primary">Master Development Strategy</h5>
+<span class="text-[10px] text-slate-500">Site Plan</span>
+</div>
+<img alt="Site Plan" class="rounded-lg w-full shadow-lg" src="Gavin_05 portfolio2024 (1)_10.jpg.jpeg"/>
+</div>
+<!-- Layout Details Grid -->
+<div class="grid gap-8 md:grid-cols-2">
+<div class="rounded-2xl border border-primary/10 bg-slate-50 dark:bg-slate-900/50 p-6">
+<h5 class="mb-4 text-xs font-bold uppercase tracking-widest text-primary text-center">Column Layout</h5>
+<div class="aspect-square w-full rounded-lg bg-white p-2">
+<img alt="Column Layout Grid" class="h-full w-full object-contain" src="Gavin_05 portfolio2024 (1)_7.jpg.jpeg"/>
+</div>
+</div>
+<div class="rounded-2xl border border-primary/10 bg-slate-50 dark:bg-slate-900/50 p-6">
+<h5 class="mb-4 text-xs font-bold uppercase tracking-widest text-primary text-center">Floor Plan A &amp; B</h5>
+<div class="aspect-square w-full rounded-lg bg-white p-2">
+<img alt="Detailed Floor Plans" class="h-full w-full object-contain" src="Gavin_05 portfolio2024 (1)_5.jpg.jpeg"/>
+</div>
+</div>
+</div>
+</div>
+<div class="lg:col-span-4">
+<div class="sticky top-24 rounded-2xl border border-primary/10 bg-slate-900 p-8">
+<h4 class="text-2xl font-bold text-white mb-8">Execution Standards</h4>
+<ul class="space-y-8">
+<li class="flex items-start gap-4">
+<div class="flex-shrink-0 mt-1 h-6 w-6 rounded-full bg-primary/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-sm">check</span>
+</div>
+<div>
+<p class="font-bold text-white">BIM Level 3 Coordination</p>
+<p class="mt-1 text-sm text-slate-400 leading-relaxed">Fully integrated multi-disciplinary models ensuring clash-free execution for column grids and MEP services.</p>
+</div>
+</li>
+<li class="flex items-start gap-4">
+<div class="flex-shrink-0 mt-1 h-6 w-6 rounded-full bg-primary/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-sm">check</span>
+</div>
+<div>
+<p class="font-bold text-white">Precision Layouts</p>
+<p class="mt-1 text-sm text-slate-400 leading-relaxed">Direct translation of computational mesh aggregation into site-ready floor plates and column layouts.</p>
+</div>
+</li>
+<li class="flex items-start gap-4">
+<div class="flex-shrink-0 mt-1 h-6 w-6 rounded-full bg-primary/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-sm">check</span>
+</div>
+<div>
+<p class="font-bold text-white">Fabrication Ready</p>
+<p class="mt-1 text-sm text-slate-400 leading-relaxed">Standardized documentation for direct-to-fab workflows, reducing construction time by 20%.</p>
+</div>
+</li>
+</ul>
+<div class="mt-12 rounded-xl bg-primary/10 p-6 border border-primary/20">
+<span class="material-symbols-outlined text-primary text-3xl mb-4">architecture</span>
+<h5 class="text-white font-bold mb-2">Technical Excellence</h5>
+<p class="text-xs text-slate-400 leading-relaxed italic">"Architecture is where precision meets poetry through systematic digital integration."</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Skills Section -->
+<section class="py-24 lg:py-32" id="skills">
+<div class="mx-auto max-w-7xl px-6 lg:px-10">
+<div class="mb-16 text-center">
+<h2 class="text-sm font-bold uppercase tracking-[0.2em] text-primary">Technical Stack</h2>
+<h3 class="mt-2 text-4xl font-bold text-slate-900 dark:text-white">Software &amp; Expertise</h3>
+</div>
+<div class="grid grid-cols-2 gap-4 md:grid-cols-4 lg:grid-cols-6">
+<div class="flex flex-col items-center justify-center rounded-xl border border-primary/10 bg-primary/5 p-8 text-center transition-all hover:bg-primary/10">
+<span class="text-lg font-bold text-slate-900 dark:text-white">Revit</span>
+</div>
+<div class="flex flex-col items-center justify-center rounded-xl border border-primary/10 bg-primary/5 p-8 text-center transition-all hover:bg-primary/10">
+<span class="text-lg font-bold text-slate-900 dark:text-white">Rhino</span>
+</div>
+<div class="flex flex-col items-center justify-center rounded-xl border border-primary/10 bg-primary/5 p-8 text-center transition-all hover:bg-primary/10">
+<span class="text-lg font-bold text-slate-900 dark:text-white">Grasshopper</span>
+</div>
+<div class="flex flex-col items-center justify-center rounded-xl border border-primary/10 bg-primary/5 p-8 text-center transition-all hover:bg-primary/10">
+<span class="text-lg font-bold text-slate-900 dark:text-white">AutoCAD</span>
+</div>
+<div class="flex flex-col items-center justify-center rounded-xl border border-primary/10 bg-primary/5 p-8 text-center transition-all hover:bg-primary/10">
+<span class="text-lg font-bold text-slate-900 dark:text-white">Navisworks</span>
+</div>
+<div class="flex flex-col items-center justify-center rounded-xl border border-primary/10 bg-primary/5 p-8 text-center transition-all hover:bg-primary/10">
+<span class="text-lg font-bold text-slate-900 dark:text-white">Enscape</span>
+</div>
+<div class="flex flex-col items-center justify-center rounded-xl border border-primary/10 bg-primary/5 p-8 text-center transition-all hover:bg-primary/10">
+<span class="text-lg font-bold text-slate-900 dark:text-white">Dynamo</span>
+</div>
+<div class="flex flex-col items-center justify-center rounded-xl border border-primary/10 bg-primary/5 p-8 text-center transition-all hover:bg-primary/10">
+<span class="text-lg font-bold text-slate-900 dark:text-white">V-Ray</span>
+</div>
+<div class="flex flex-col items-center justify-center rounded-xl border border-primary/10 bg-primary/5 p-8 text-center transition-all hover:bg-primary/10">
+<span class="text-lg font-bold text-slate-900 dark:text-white">Photoshop</span>
+</div>
+<div class="flex flex-col items-center justify-center rounded-xl border border-primary/10 bg-primary/5 p-8 text-center transition-all hover:bg-primary/10">
+<span class="text-lg font-bold text-slate-900 dark:text-white">Sketchup</span>
+</div>
+<div class="flex flex-col items-center justify-center rounded-xl border border-primary/10 bg-primary/5 p-8 text-center transition-all hover:bg-primary/10">
+<span class="text-lg font-bold text-slate-900 dark:text-white">Blender</span>
+</div>
+<div class="flex flex-col items-center justify-center rounded-xl border border-primary/10 bg-primary/5 p-8 text-center transition-all hover:bg-primary/10">
+<span class="text-lg font-bold text-slate-900 dark:text-white">Python</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Professional Journey -->
+<section class="bg-background-light py-24 dark:bg-background-dark lg:py-32" id="experience">
+<div class="mx-auto max-w-7xl px-6 lg:px-10">
+<div class="grid gap-16 lg:grid-cols-2">
+<div>
+<h3 class="mb-10 text-3xl font-bold text-slate-900 dark:text-white">Experience</h3>
+<div class="space-y-8 border-l-2 border-primary/20 pl-8">
+<div class="relative">
+<div class="absolute -left-[41px] top-0 h-4 w-4 rounded-full bg-primary shadow-[0_0_10px_rgba(244,140,37,0.5)]"></div>
+<div class="text-sm font-bold text-primary uppercase">2021 — PRESENT</div>
+<h4 class="mt-1 text-xl font-bold text-slate-900 dark:text-white">Lead BIM Specialist</h4>
+<div class="text-slate-500">Global Design Studio, London (Remote)</div>
+<p class="mt-4 text-slate-600 dark:text-slate-400">Overseeing computational design workflows and BIM implementation for multi-billion dollar infrastructure projects across Europe and Asia.</p>
+</div>
+<div class="relative">
+<div class="absolute -left-[41px] top-0 h-4 w-4 rounded-full bg-slate-400"></div>
+<div class="text-sm font-bold text-primary uppercase">2018 — 2021</div>
+<h4 class="mt-1 text-xl font-bold text-slate-900 dark:text-white">Architectural Designer</h4>
+<div class="text-slate-500">Parametric Urbanism Lab</div>
+<p class="mt-4 text-slate-600 dark:text-slate-400">Focused on generative urban layouts and environmental impact simulations using Grasshopper, Ladybug, and custom Python components.</p>
+</div>
+</div>
+</div>
+<div>
+<h3 class="mb-10 text-3xl font-bold text-slate-900 dark:text-white">Education</h3>
+<div class="space-y-8 border-l-2 border-primary/20 pl-8">
+<div class="relative">
+<div class="absolute -left-[41px] top-0 h-4 w-4 rounded-full bg-primary"></div>
+<div class="text-sm font-bold text-primary uppercase">2016 — 2018</div>
+<h4 class="mt-1 text-xl font-bold text-slate-900 dark:text-white">Master of Architecture (M.Arch)</h4>
+<div class="text-slate-500">Digital Technology in Buildings Specialization</div>
+<p class="mt-4 text-slate-600 dark:text-slate-400">Thesis: "Automated Geometry Optimization for Façade Engineering using Machine Learning". Focus on high-performance envelopes.</p>
+</div>
+<div class="relative">
+<div class="absolute -left-[41px] top-0 h-4 w-4 rounded-full bg-slate-400"></div>
+<div class="text-sm font-bold text-primary uppercase">2011 — 2016</div>
+<h4 class="mt-1 text-xl font-bold text-slate-900 dark:text-white">Bachelor of Architecture</h4>
+<div class="text-slate-500">University of Architecture &amp; Arts</div>
+<p class="mt-4 text-slate-600 dark:text-slate-400">Distinction in Design Studio and Structural Analysis. Excellence Award for Graduation Project.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="bg-primary py-24 text-background-dark lg:py-32" id="contact">
+  <div class="mx-auto max-w-7xl px-6 lg:px-10">
+
+    <div class="grid items-center gap-16 lg:grid-cols-2">
+
+      <!-- Left Content -->
+      <div>
+        <h2 class="text-sm font-bold uppercase tracking-[0.2em] text-background-dark/60">
+          Get in touch
+        </h2>
+
+        <h3 class="mt-2 text-5xl font-black md:text-6xl leading-tight">
+          Let's build the future together.
+        </h3>
+
+        <p class="mt-8 max-w-md text-lg font-medium text-background-dark/80">
+          Interested in digital integration, BIM management, or a project collaboration? 
+          I'm currently accepting new commissions and consulting roles worldwide.
+        </p>
+
+        <div class="mt-12 space-y-6">
+
+          <div class="flex items-center gap-4">
+            <span class="material-symbols-outlined text-3xl">mail</span>
+            <span class="text-lg font-semibold">gavinderal@gmail.com</span>
+          </div>
+
+          <div class="flex items-center gap-4">
+            <span class="material-symbols-outlined text-3xl">call</span>
+            <span class="text-lg font-semibold">+91 9677976789</span>
+          </div>
+
+          <div class="flex items-center gap-4">
+            <span class="material-symbols-outlined text-3xl">location_on</span>
+            <span class="text-lg font-semibold">Tenkasi, Tamil Nadu</span>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Form -->
+      <div class="rounded-2xl bg-background-dark p-8 shadow-2xl lg:p-12">
+
+        <form id="contact-form" class="space-y-6">
+
+          <!-- Name -->
+<div>
+  <label for="name" class="block text-xs font-bold uppercase tracking-wider text-slate-400">
+    Your Name
+  </label>
+  <input 
+    id="name"
+    name="name"
+    type="text"
+    required
+    placeholder="Enter your name"
+    class="mt-2 w-full border border-white/20 rounded-lg bg-transparent px-4 py-3 text-white placeholder-slate-500 
+    focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary transition-all"
+  />
+</div>
+
+<!-- Email -->
+<div>
+  <label for="email" class="block text-xs font-bold uppercase tracking-wider text-slate-400">
+    Email Address
+  </label>
+  <input 
+    id="email"
+    name="email"
+    type="email"
+    required
+    placeholder="Enter your email"
+    class="mt-2 w-full border border-white/20 rounded-lg bg-transparent px-4 py-3 text-white placeholder-slate-500 
+    focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary transition-all"
+  />
+</div>
+
+<!-- Message -->
+<div>
+  <label for="message" class="block text-xs font-bold uppercase tracking-wider text-slate-400">
+    Message
+  </label>
+  <textarea 
+    id="message"
+    name="message"
+    rows="4"
+    required
+    placeholder="Write your message"
+    class="mt-2 w-full border border-white/20 rounded-lg bg-transparent px-4 py-3 text-white placeholder-slate-500 
+    focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary resize-none transition-all"
+  ></textarea>
+</div>
+          <!-- Button -->
+          <button 
+  type="submit"
+  class="w-full rounded-lg bg-primary py-4 text-sm font-bold uppercase tracking-widest text-background-dark transition-all duration-300 hover:bg-primary/90 hover:shadow-lg"
+>
+  Send Message
+</button>
+
+<!-- Success Message -->
+<p id="form-status" class="text-green-400 text-sm mt-4 hidden text-center">
+  Message sent successfully!
+</p>
+
+        </form>
+
+      </div>
+
+    </div>
+  </div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-background-dark py-12 text-slate-500">
+<div class="mx-auto max-w-7xl px-6 lg:px-10">
+<div class="flex flex-col items-center justify-between gap-8 md:flex-row">
+<div class="flex items-center gap-3">
+<div class="flex h-6 w-6 items-center justify-center rounded bg-primary/20 text-primary">
+<span class="material-symbols-outlined text-sm font-bold">architecture</span>
+</div>
+<span class="text-sm font-bold tracking-tight text-white">Ar. Gavin Deral</span>
+</div>
+<div class="flex gap-8 text-sm">
+<a class="hover:text-primary transition-colors" href="https://www.linkedin.com/in/gavin-deral-425721200/">LinkedIn</a>
+<a class="hover:text-primary transition-colors" href="https://www.instagram.com/gavinderal_05/?hl=en">Instagram</a>
+<a class="hover:text-primary transition-colors" href="https://in.pinterest.com/gavinderal/">Pintrest</a>
+<a class="hover:text-primary transition-colors" href="https://www.behance.net/gavinderal/moodboards">Behance</a>
+
+</div>
+<p class="text-xs">© 2024 Ar. Gavin Deral. All Rights Reserved.</p>
+</div>
+</div>
+</footer>
+</div>
+
+
+
+<script>
+const menuBtn = document.getElementById("menuBtn");
+const mobileMenu = document.getElementById("mobileMenu");
+const menuIcon = document.getElementById("menuIcon");
+
+let isOpen = false;
+
+menuBtn.addEventListener("click", () => {
+  isOpen = !isOpen;
+
+  if (isOpen) {
+    mobileMenu.classList.remove("max-h-0");
+    mobileMenu.classList.add("max-h-96"); // adjust height if needed
+    menuIcon.textContent = "close";
+  } else {
+    mobileMenu.classList.remove("max-h-96");
+    mobileMenu.classList.add("max-h-0");
+    menuIcon.textContent = "menu";
+  }
+});
+</script>
+
+<script>
+const navLinks = mobileMenu.querySelectorAll("a");
+
+navLinks.forEach(link => {
+  link.addEventListener("click", () => {
+    mobileMenu.classList.remove("max-h-96");
+    mobileMenu.classList.add("max-h-0");
+    menuIcon.textContent = "menu";
+    isOpen = false;
+  });
+});
+</script>
+
+<script>
+  const text = "Ar. Gavin Deral";
+  const typingElement = document.getElementById("typing-text");
+
+  let index = 0;
+
+  function typeEffect() {
+    if (index < text.length) {
+      typingElement.innerHTML += text.charAt(index);
+      index++;
+      setTimeout(typeEffect, 80); // typing speed
+    }
+  }
+
+  typeEffect();
+</script>
+
+<script>
+  const roles = [
+    "BIM Specialist ",
+    "Computational Designer ",
+    "Architect ",
+    "Digital Design Technologist ",
+  ];
+
+  let roleIndex = 0;
+  let charIndex = 0;
+  let isDeleting = false;
+  const typingSpeed = 80;
+  const deletingSpeed = 40;
+  const delayBetweenRoles = 1500;
+
+  const roleElement = document.getElementById("roles-text");
+
+  function typeRoles() {
+    const currentRole = roles[roleIndex];
+
+    if (isDeleting) {
+      roleElement.textContent = currentRole.substring(0, charIndex--);
+    } else {
+      roleElement.textContent = currentRole.substring(0, charIndex++);
+    }
+
+    if (!isDeleting && charIndex === currentRole.length) {
+      isDeleting = true;
+      setTimeout(typeRoles, delayBetweenRoles);
+      return;
+    }
+
+    if (isDeleting && charIndex === 0) {
+      isDeleting = false;
+      roleIndex = (roleIndex + 1) % roles.length;
+    }
+
+    setTimeout(typeRoles, isDeleting ? deletingSpeed : typingSpeed);
+  }
+
+  typeRoles();
+</script>
+
+
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+
+<script>
+  (function(){
+    emailjs.init("xQh7xqHfyrLgHc5aF"); // replace
+  })();
+</script>
+
+
+<script>
+  const form = document.getElementById("contact-form");
+  const status = document.getElementById("form-status");
+
+  form.addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    emailjs.sendForm(
+      "service_suqb243",
+      "template_v340514",
+      this
+    ).then(() => {
+
+      // Show success message
+      status.classList.remove("hidden");
+
+      // Reset form
+      form.reset();
+
+      // Optional: auto refresh after 3 seconds
+      setTimeout(() => {
+        location.reload();
+      }, 3000);
+
+    }, (error) => {
+      status.textContent = "❌ Failed to send message. Try again.";
+      status.classList.remove("hidden");
+      status.classList.remove("text-green-400");
+      status.classList.add("text-red-400");
+      console.error(error);
+    });
+  });
+</script>
+</body></html>
+
+
+
+
+
